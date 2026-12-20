@@ -1,7 +1,7 @@
 {
   "name": "replynodes",
   "version": "0.1.4",
-  "description": "Read-only web search, scraping, crawling, Reddit, YouTube, App Store, Hacker News, and brand-intelligence MCP server for Cursor. Connect to the canonical public endpoint, authenticate with your claimed API key, and call tools via Cursor's Tools panel.",
+  "description": "Web search, scraping, crawling, Reddit, YouTube, App Store, Hacker News, and brand-intelligence MCP server for Cursor. Connect to the canonical public endpoint, authenticate with your claimed API key, and call tools via Cursor's Tools panel.",
   "readme": "README.md",
   "icon": "assets/logo.svg",
   "category": "data-and-analytics",
@@ -14,8 +14,7 @@
     "youtube",
     "app-store",
     "hacker-news",
-    "brand-intelligence",
-    "read-only"
+    "brand-intelligence"
   ],
   "repository": "https://github.com/replynodes/replynodes-mcp",
   "homepage": "https://replynodes.com",
