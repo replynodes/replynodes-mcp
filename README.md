@@ -105,7 +105,7 @@ untrusted endpoint as permission to perform an operation.
 
 The endpoint override is intended for compatible HTTPS deployments or testing.
 It is rejected when it is not a valid HTTPS URL. Never include credentials in
-an override URL. The default endpoint is the supported public read-only service.
+an override URL. The default endpoint is the supported public service.
 
 Any additional command-line arguments are forwarded to `mcp-remote` (for
 example, `--debug`). Debug logging can expose connection details, so use it
