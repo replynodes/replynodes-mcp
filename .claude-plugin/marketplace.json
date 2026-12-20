@@ -9,7 +9,7 @@
     {
       "name": "replynodes-mcp",
       "source": "./",
-      "description": "Connect Claude to ReplyNodes' public, read-only data over MCP."
+      "description": "Connect Claude to ReplyNodes' public data over MCP."
     }
   ]
 }

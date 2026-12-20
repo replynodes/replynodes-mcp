@@ -2,7 +2,7 @@
   "name": "replynodes-mcp",
   "displayName": "ReplyNodes",
   "version": "0.1.3",
-  "description": "Connect Claude to ReplyNodes' public, read-only web data over MCP — web search, scraping, crawling, Reddit, YouTube, App Store, Google Play, Hacker News, and brand intelligence.",
+  "description": "Connect Claude to ReplyNodes' public web data over MCP — web search, scraping, crawling, Reddit, YouTube, App Store, Google Play, Hacker News, and brand intelligence.",
   "author": {
     "name": "Replynodes",
     "url": "https://replynodes.com"
@@ -10,7 +10,7 @@
   "homepage": "https://replynodes.com",
   "repository": "https://github.com/replynodes/replynodes-mcp",
   "license": "MIT",
-  "keywords": ["mcp", "replynodes", "web-search", "web-scraping", "reddit", "youtube", "app-store", "google-play", "hacker-news", "brand-intelligence", "ai-agent", "read-only"],
+  "keywords": ["mcp", "replynodes", "web-search", "web-scraping", "reddit", "youtube", "app-store", "google-play", "hacker-news", "brand-intelligence", "ai-agent"],
   "mcpServers": {
     "replynodes": {
       "command": "npx",
