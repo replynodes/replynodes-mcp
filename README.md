@@ -3,6 +3,8 @@
 [![npm version](https://img.shields.io/npm/v/@replynodes/mcp.svg)](https://www.npmjs.com/package/@replynodes/mcp)
 [![License: MIT](https://img.shields.io/npm/l/@replynodes/mcp.svg)](https://github.com/replynodes/replynodes-mcp/blob/master/LICENSE)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-replynodes-replynodes-mcp-17a5366e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-replynodes-replynodes-mcp-17a5366e)
+
 # ReplyNodes MCP
 
 Connect an AI agent to ReplyNodes' public context tools through one remote MCP
