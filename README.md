@@ -2,6 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/@replynodes/mcp.svg)](https://www.npmjs.com/package/@replynodes/mcp)
 [![License: MIT](https://img.shields.io/npm/l/@replynodes/mcp.svg)](https://github.com/replynodes/replynodes-mcp/blob/master/LICENSE)
+[![replynodes/replynodes-mcp MCP server](https://glama.ai/mcp/servers/replynodes/replynodes-mcp/badges/score.svg)](https://glama.ai/mcp/servers/replynodes/replynodes-mcp)
 
 # ReplyNodes MCP
 
