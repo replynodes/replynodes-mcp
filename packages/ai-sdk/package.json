@@ -1,0 +1,47 @@
+{
+  "name": "@replynodes/ai-sdk",
+  "version": "0.1.0",
+  "description": "ReplyNodes tools for the Vercel AI SDK: URL to Markdown, web search, crawl, brand and logo lookup.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+      "require": { "types": "./dist/index.d.cts", "default": "./dist/index.cjs" }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "keywords": ["ai-sdk", "vercel-ai-sdk", "ai", "tools", "replynodes", "web-search", "web-scraping", "web-crawler", "markdown", "brand", "logo", "llm"],
+  "license": "MIT",
+  "author": "Replynodes",
+  "homepage": "https://docs.replynodes.com/integrations/vercel-ai-sdk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/replynodes/replynodes-mcp.git",
+    "directory": "packages/ai-sdk"
+  },
+  "bugs": { "url": "https://github.com/replynodes/replynodes-mcp/issues" },
+  "peerDependencies": {
+    "ai": "^7.0.0",
+    "zod": "^3.25.76 || ^4.1.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ai": "^7.1.23",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0",
+    "zod": "^4.1.8"
+  }
+}
