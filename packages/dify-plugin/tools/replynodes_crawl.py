@@ -2,11 +2,13 @@ from __future__ import annotations
 
 from typing import Any
 
-from tools.base import ReplyNodesTool
+from dify_plugin import Tool
+
+from tools.base import ReplyNodesToolMixin
 from tools.client import CRAWL_TIMEOUT, clamp_int, request_json, validate_url
 
 
-class CrawlTool(ReplyNodesTool):
+class CrawlTool(ReplyNodesToolMixin, Tool):
     def run(self, api_key: str, params: dict[str, Any]) -> tuple[Any, str]:
         query = {
             "url": validate_url(params.get("url")),
