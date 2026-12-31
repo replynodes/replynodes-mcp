@@ -1,0 +1,32 @@
+version: 0.1.0
+type: plugin
+author: replynodes
+name: replynodes
+label:
+  en_US: ReplyNodes
+  zh_Hans: ReplyNodes
+description:
+  en_US: Convert URLs to Markdown, search the web, crawl sites and look up brand data and logos with the ReplyNodes API.
+  zh_Hans: 通过 ReplyNodes API 将网址转换为 Markdown、搜索网页、抓取网站，并查询品牌信息和徽标。
+icon: icon.svg
+resource:
+  memory: 268435456
+  permission: {}
+plugins:
+  tools:
+    - provider/replynodes.yaml
+meta:
+  version: 0.1.0
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+created_at: 2026-12-31T00:00:00+00:00
+privacy: PRIVACY.md
+verified: false
+tags:
+  - search
+  - rag

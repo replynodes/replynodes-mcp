@@ -1,0 +1,26 @@
+identity:
+  name: logo_lookup
+  author: replynodes
+  label:
+    en_US: Logo Lookup
+    zh_Hans: 徽标查询
+description:
+  human:
+    en_US: Find the logo, variants, favicon and social image for a domain.
+    zh_Hans: 查找域名的徽标、变体、网站图标和社交分享图。
+  llm: Returns the primary logo URL, logo variants, favicon and og image for a bare domain such as example.com.
+parameters:
+  - name: domain
+    type: string
+    required: true
+    label:
+      en_US: Domain
+      zh_Hans: 域名
+    human_description:
+      en_US: Bare domain such as example.com (no scheme or path).
+      zh_Hans: 纯域名，例如 example.com（不含协议和路径）。
+    llm_description: Bare domain such as example.com, no scheme or path.
+    form: llm
+extra:
+  python:
+    source: tools/replynodes_logo.py

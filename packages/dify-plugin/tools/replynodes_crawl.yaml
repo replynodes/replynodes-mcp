@@ -1,0 +1,48 @@
+identity:
+  name: crawl_site
+  author: replynodes
+  label:
+    en_US: Crawl Site
+    zh_Hans: 网站抓取
+description:
+  human:
+    en_US: Crawl a site from a starting URL and return each page as Markdown.
+    zh_Hans: 从起始网址抓取网站，并以 Markdown 返回每个页面。
+  llm: Crawls pages starting from one http or https URL and returns each page with url, depth, title and Markdown.
+parameters:
+  - name: url
+    type: string
+    required: true
+    label:
+      en_US: Start URL
+      zh_Hans: 起始网址
+    human_description:
+      en_US: The http:// or https:// URL to start crawling from.
+      zh_Hans: 开始抓取的 http:// 或 https:// 网址。
+    llm_description: Absolute http or https URL to start the crawl from.
+    form: llm
+  - name: max_pages
+    type: number
+    required: false
+    label:
+      en_US: Max pages
+      zh_Hans: 最大页数
+    human_description:
+      en_US: Maximum pages to crawl (1 to 50).
+      zh_Hans: 最多抓取的页数（1 至 50）。
+    llm_description: Optional maximum number of pages, 1 to 50.
+    form: form
+  - name: max_depth
+    type: number
+    required: false
+    label:
+      en_US: Max depth
+      zh_Hans: 最大深度
+    human_description:
+      en_US: Link depth to follow (1 to 3).
+      zh_Hans: 跟随链接的深度（1 至 3）。
+    llm_description: Optional link depth, 1 to 3.
+    form: form
+extra:
+  python:
+    source: tools/replynodes_crawl.py

@@ -1,0 +1,37 @@
+identity:
+  name: brand_lookup
+  author: replynodes
+  label:
+    en_US: Brand Lookup
+    zh_Hans: 品牌查询
+description:
+  human:
+    en_US: Look up a brand by domain or URL, including name, description, logos, colors, fonts and social links.
+    zh_Hans: 按域名或网址查询品牌，包括名称、简介、徽标、颜色、字体和社交链接。
+  llm: Retrieves brand data for a company website, including name, description, logos, colors, fonts, social links, favicon and og image. Provide exactly one of domain or url.
+parameters:
+  - name: domain
+    type: string
+    required: false
+    label:
+      en_US: Domain
+      zh_Hans: 域名
+    human_description:
+      en_US: Bare domain such as example.com. Use this or URL.
+      zh_Hans: 纯域名，例如 example.com。与网址二选一。
+    llm_description: Bare domain such as example.com, no scheme or path. Provide this or url, not both.
+    form: llm
+  - name: url
+    type: string
+    required: false
+    label:
+      en_US: URL
+      zh_Hans: 网址
+    human_description:
+      en_US: Full http:// or https:// URL. Use this or Domain.
+      zh_Hans: 完整的 http:// 或 https:// 网址。与域名二选一。
+    llm_description: Absolute http or https URL of the site. Provide this or domain, not both.
+    form: llm
+extra:
+  python:
+    source: tools/replynodes_brand.py

@@ -1,0 +1,26 @@
+# Tests, caches, environments and local state are not part of the package.
+tests/
+upstream/
+dist-pkg/
+pytest.ini
+requirements-dev.txt
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+.env
+.env.*
+*.log
+.git/
+.gitignore
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.difypkg
