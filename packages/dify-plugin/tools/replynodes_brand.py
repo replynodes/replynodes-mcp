@@ -2,11 +2,13 @@ from __future__ import annotations
 
 from typing import Any
 
-from tools.base import ReplyNodesTool
+from dify_plugin import Tool
+
+from tools.base import ReplyNodesToolMixin
 from tools.client import ReplyNodesError, request_json, validate_domain, validate_url
 
 
-class BrandTool(ReplyNodesTool):
+class BrandTool(ReplyNodesToolMixin, Tool):
     def run(self, api_key: str, params: dict[str, Any]) -> tuple[Any, str]:
         domain = (params.get("domain") or "").strip()
         url = (params.get("url") or "").strip()

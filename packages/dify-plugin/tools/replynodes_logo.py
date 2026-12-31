@@ -2,11 +2,13 @@ from __future__ import annotations
 
 from typing import Any
 
-from tools.base import ReplyNodesTool
+from dify_plugin import Tool
+
+from tools.base import ReplyNodesToolMixin
 from tools.client import request_json, validate_domain
 
 
-class LogoTool(ReplyNodesTool):
+class LogoTool(ReplyNodesToolMixin, Tool):
     def run(self, api_key: str, params: dict[str, Any]) -> tuple[Any, str]:
         domain = validate_domain(params.get("domain"))
         body = request_json(api_key, "/v1/brand/logo", {"domain": domain})

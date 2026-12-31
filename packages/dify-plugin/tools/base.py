@@ -3,14 +3,17 @@ from __future__ import annotations
 from collections.abc import Generator
 from typing import Any
 
-from dify_plugin import Tool
 from dify_plugin.entities.tool import ToolInvokeMessage
 
 from tools.client import ReplyNodesError
 
 
-class ReplyNodesTool(Tool):
-    """Base class: reads the credential, runs `run`, emits JSON plus text."""
+class ReplyNodesToolMixin:
+    """Mixin: reads the credential, runs `run`, emits JSON plus text.
+
+    Deliberately not a Tool subclass: Dify's loader rejects tool modules that
+    expose more than one Tool subclass, imported names included.
+    """
 
     def _api_key(self) -> str:
         return str((self.runtime.credentials or {}).get("replynodes_api_key", "") or "")

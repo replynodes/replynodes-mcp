@@ -2,7 +2,9 @@ from __future__ import annotations
 
 from typing import Any
 
-from tools.base import ReplyNodesTool
+from dify_plugin import Tool
+
+from tools.base import ReplyNodesToolMixin
 from tools.client import ReplyNodesError, clamp_int, request_json
 
 
@@ -23,7 +25,7 @@ def format_results(body: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
-class SearchTool(ReplyNodesTool):
+class SearchTool(ReplyNodesToolMixin, Tool):
     def run(self, api_key: str, params: dict[str, Any]) -> tuple[Any, str]:
         q = (params.get("query") or "").strip()
         if not q:
