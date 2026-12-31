@@ -4,6 +4,8 @@
 [![License: MIT](https://img.shields.io/npm/l/@replynodes/mcp.svg)](https://github.com/replynodes/replynodes-mcp/blob/master/LICENSE)
 [![replynodes/replynodes-mcp MCP server](https://glama.ai/mcp/servers/replynodes/replynodes-mcp/badges/score.svg)](https://glama.ai/mcp/servers/replynodes/replynodes-mcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-replynodes-replynodes-mcp-17a5366e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-replynodes-replynodes-mcp-17a5366e)
+
 # ReplyNodes MCP
 
 Connect an AI agent to ReplyNodes' public context tools through one remote MCP
