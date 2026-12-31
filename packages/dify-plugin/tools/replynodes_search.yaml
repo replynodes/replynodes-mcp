@@ -1,0 +1,89 @@
+identity:
+  name: web_search
+  author: replynodes
+  label:
+    en_US: Web Search
+    zh_Hans: 网页搜索
+description:
+  human:
+    en_US: Search the web and return titles, snippets and URLs.
+    zh_Hans: 搜索网页并返回标题、摘要和链接。
+  llm: Searches the web for a query and returns ranked results with title, snippet, url and domain.
+parameters:
+  - name: query
+    type: string
+    required: true
+    label:
+      en_US: Query
+      zh_Hans: 查询
+    human_description:
+      en_US: What to search for.
+      zh_Hans: 搜索内容。
+    llm_description: Search query.
+    form: llm
+  - name: limit
+    type: number
+    required: false
+    label:
+      en_US: Result limit
+      zh_Hans: 结果数量
+    human_description:
+      en_US: Number of results (1 to 50).
+      zh_Hans: 结果数量（1 至 50）。
+    llm_description: Optional number of results, 1 to 50.
+    form: form
+  - name: page
+    type: number
+    required: false
+    label:
+      en_US: Page
+      zh_Hans: 页码
+    human_description:
+      en_US: Result page (1 or 2).
+      zh_Hans: 结果页码（1 或 2）。
+    llm_description: Optional result page, 1 or 2.
+    form: form
+  - name: language
+    type: select
+    required: false
+    label:
+      en_US: Language
+      zh_Hans: 语言
+    human_description:
+      en_US: Search language.
+      zh_Hans: 搜索语言。
+    llm_description: Optional language, en-US or en-GB.
+    form: form
+    options:
+      - value: en-US
+        label:
+          en_US: English (US)
+          zh_Hans: 英语（美国）
+      - value: en-GB
+        label:
+          en_US: English (UK)
+          zh_Hans: 英语（英国）
+  - name: time_range
+    type: select
+    required: false
+    label:
+      en_US: Time range
+      zh_Hans: 时间范围
+    human_description:
+      en_US: Restrict results to the last week.
+      zh_Hans: 仅限最近一周的结果。
+    llm_description: Optional time range. Use week to restrict results to the past week.
+    form: form
+    default: any
+    options:
+      - value: any
+        label:
+          en_US: Any time
+          zh_Hans: 不限时间
+      - value: week
+        label:
+          en_US: Past week
+          zh_Hans: 过去一周
+extra:
+  python:
+    source: tools/replynodes_search.py

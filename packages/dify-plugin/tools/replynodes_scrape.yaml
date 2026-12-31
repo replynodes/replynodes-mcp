@@ -1,0 +1,59 @@
+identity:
+  name: url_to_markdown
+  author: replynodes
+  label:
+    en_US: URL to Markdown
+    zh_Hans: 网址转 Markdown
+description:
+  human:
+    en_US: Fetch a web page and convert it to clean Markdown.
+    zh_Hans: 抓取网页并转换为干净的 Markdown。
+  llm: Fetches one http or https web page and returns its main content as Markdown, with title, metadata, links and images.
+parameters:
+  - name: url
+    type: string
+    required: true
+    label:
+      en_US: URL
+      zh_Hans: 网址
+    human_description:
+      en_US: The http:// or https:// page to convert.
+      zh_Hans: 要转换的 http:// 或 https:// 页面。
+    llm_description: Absolute http or https URL of the page to convert to Markdown.
+    form: llm
+  - name: include_selectors
+    type: string
+    required: false
+    label:
+      en_US: Include selectors
+      zh_Hans: 包含选择器
+    human_description:
+      en_US: Optional CSS selectors; only matching content is kept.
+      zh_Hans: 可选的 CSS 选择器，仅保留匹配的内容。
+    llm_description: Optional comma-separated CSS selectors to keep.
+    form: llm
+  - name: exclude_selectors
+    type: string
+    required: false
+    label:
+      en_US: Exclude selectors
+      zh_Hans: 排除选择器
+    human_description:
+      en_US: Optional CSS selectors; matching content is removed.
+      zh_Hans: 可选的 CSS 选择器，移除匹配的内容。
+    llm_description: Optional comma-separated CSS selectors to remove.
+    form: llm
+  - name: max_chars
+    type: number
+    required: false
+    label:
+      en_US: Max characters
+      zh_Hans: 最大字符数
+    human_description:
+      en_US: Maximum Markdown characters to return (1 to 1048576).
+      zh_Hans: 返回的 Markdown 最大字符数（1 至 1048576）。
+    llm_description: Optional maximum number of Markdown characters to return, 1 to 1048576.
+    form: form
+extra:
+  python:
+    source: tools/replynodes_scrape.py

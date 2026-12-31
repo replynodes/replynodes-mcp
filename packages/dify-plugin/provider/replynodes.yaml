@@ -1,0 +1,36 @@
+identity:
+  author: replynodes
+  name: replynodes
+  label:
+    en_US: ReplyNodes
+    zh_Hans: ReplyNodes
+  description:
+    en_US: Convert URLs to Markdown, search the web, crawl sites and look up brand data and logos.
+    zh_Hans: 将网址转换为 Markdown、搜索网页、抓取网站，并查询品牌信息和徽标。
+  icon: icon.svg
+  tags:
+    - search
+    - rag
+credentials_for_provider:
+  replynodes_api_key:
+    type: secret-input
+    required: true
+    label:
+      en_US: ReplyNodes API key
+      zh_Hans: ReplyNodes API Key
+    placeholder:
+      en_US: Enter your ReplyNodes API key
+      zh_Hans: 请输入你的 ReplyNodes API Key
+    help:
+      en_US: Create a key at the ReplyNodes platform. A free key includes 500 credits.
+      zh_Hans: 在 ReplyNodes 平台创建密钥。免费密钥包含 500 积分。
+    url: https://platform.replynodes.com/api-keys
+tools:
+  - tools/replynodes_scrape.yaml
+  - tools/replynodes_search.yaml
+  - tools/replynodes_crawl.yaml
+  - tools/replynodes_brand.yaml
+  - tools/replynodes_logo.yaml
+extra:
+  python:
+    source: provider/replynodes.py
