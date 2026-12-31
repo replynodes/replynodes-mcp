@@ -2,7 +2,7 @@
 
 [ReplyNodes](https://replynodes.com) tools for the [Vercel AI SDK](https://ai-sdk.dev). Give a model the ability to turn URLs into Markdown, search the web, crawl a site, and look up a company's brand and logo.
 
-Docs: https://docs.replynodes.com/integrations/vercel-ai-sdk
+Docs: https://docs.replynodes.com/docs/integrations/vercel-ai-sdk
 
 ## Install
 

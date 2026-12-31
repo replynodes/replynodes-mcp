@@ -44,7 +44,7 @@ const { text } = await generateText({
 });
 
 console.log(text);`,
-  docsUrl: 'https://docs.replynodes.com/integrations/vercel-ai-sdk',
+  docsUrl: 'https://docs.replynodes.com/docs/integrations/vercel-ai-sdk',
   apiKeyUrl: 'https://platform.replynodes.com/api-keys',
   websiteUrl: 'https://replynodes.com',
   npmUrl: 'https://www.npmjs.com/package/@replynodes/ai-sdk',
@@ -55,7 +55,7 @@ console.log(text);`,
 
 - [ ] Package published to npm (`@replynodes/ai-sdk`), pending approval
 - [ ] Integration tested against the current AI SDK with a live key (unit tests with mocked HTTP pass; live check pending a key)
-- [ ] Docs page published at https://docs.replynodes.com/integrations/vercel-ai-sdk
+- [ ] Docs page published at https://docs.replynodes.com/docs/integrations/vercel-ai-sdk
 - [ ] `codeExample` is complete and uses current patterns (`isStepCount`)
 
 ## Commands

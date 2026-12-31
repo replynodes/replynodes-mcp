@@ -25,7 +25,7 @@
   "keywords": ["ai-sdk", "vercel-ai-sdk", "ai", "tools", "replynodes", "web-search", "web-scraping", "web-crawler", "markdown", "brand", "logo", "llm"],
   "license": "MIT",
   "author": "Replynodes",
-  "homepage": "https://docs.replynodes.com/integrations/vercel-ai-sdk",
+  "homepage": "https://docs.replynodes.com/docs/integrations/vercel-ai-sdk",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/replynodes/replynodes-mcp.git",

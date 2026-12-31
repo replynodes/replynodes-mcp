@@ -26,7 +26,7 @@ const { text } = await generateText({
 });
 
 console.log(text);`,
-  docsUrl: 'https://docs.replynodes.com/integrations/vercel-ai-sdk',
+  docsUrl: 'https://docs.replynodes.com/docs/integrations/vercel-ai-sdk',
   apiKeyUrl: 'https://platform.replynodes.com/api-keys',
   websiteUrl: 'https://replynodes.com',
   npmUrl: 'https://www.npmjs.com/package/@replynodes/ai-sdk',
