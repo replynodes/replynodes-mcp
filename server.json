@@ -1,12 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.replynodes/mcp",
-  "description": "ReplyNodes MCP; native OAuth at auth.replynodes.com (mcp:read) or rn_* API keys.",
+  "description": "Company search and research, web search, pages to Markdown, crawl and map, brand and logo lookup.",
+  "title": "ReplyNodes",
   "repository": {
     "url": "https://github.com/replynodes/replynodes-mcp",
     "source": "github"
   },
-  "version": "0.1.3",
+  "version": "0.1.4",
+  "websiteUrl": "https://replynodes.com/mcp",
   "packages": [
     {
       "registryType": "npm",
