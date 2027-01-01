@@ -14,8 +14,19 @@ jobs:
     steps:
       - name: Checkout source
         uses: actions/checkout@v5
-      - name: Install latest mcp-publisher
-        run: curl -L https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz | tar xz mcp-publisher
+      - name: Install mcp-publisher (pinned)
+        env:
+          MCP_PUBLISHER_VERSION: v1.8.66
+          # sha256 of mcp-publisher_linux_amd64.tar.gz in the release above
+          MCP_PUBLISHER_SHA256: 95ae0e02ec5894227f1fe639bd92d73d0c2e3a396a89f798274f1404c3d4faa0
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 -o mcp-publisher.tar.gz \
+            "https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}/mcp-publisher_linux_amd64.tar.gz"
+          echo "${MCP_PUBLISHER_SHA256}  mcp-publisher.tar.gz" | sha256sum -c -
+          tar xzf mcp-publisher.tar.gz mcp-publisher
+          rm mcp-publisher.tar.gz
+          ./mcp-publisher --version
       - name: Authenticate to MCP Registry
         run: ./mcp-publisher login github-oidc
       - name: Publish server metadata
